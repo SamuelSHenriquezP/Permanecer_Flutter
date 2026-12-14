@@ -1,0 +1,10 @@
+# Compilados Android
+*.apk
+*.aab
+
+# Flutter/Dart
+.dart_tool/
+build/
+.env
+.DS_Store
+Thumbs.db
